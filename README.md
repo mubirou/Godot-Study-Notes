@@ -1,5 +1,6 @@
-# 📝 Godot Study Notes
 <a id="TOP"></a>
+
+# 📝 Godot Study Notes
 
 [mubirou.com](https://mubirou.com/webxr-lab/) 👈公開サイト（2026/4/1以降一時停止）  
 [webxr_template_240815.zip](https://github.com/mubirou/Godot/blob/main/zip/webxr_template_240815.zip) 👈自作テンプレート（4.2.2対応）  
