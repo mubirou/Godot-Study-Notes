@@ -1,5 +1,11 @@
 # 📝 Godot Study Notes<a id="TOP"></a>
 
+
+### [mubirou.com](https://mubirou.com/webxr-lab/) 👈公開サイト（2026/4/1以降一時停止）
+### [webxr_template_240815.zip](https://github.com/mubirou/Godot/blob/main/zip/webxr_template_240815.zip) 👈自作テンプレート（4.2.2対応）
+📝 [Godotとの出会い](#encounter)  
+
+
 ### **目次（Godot 4.0-4.2 対応）**
 
 ＜WebXR 対応＞  
