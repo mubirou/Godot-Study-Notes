@@ -1,4 +1,4 @@
-# 📝 Godot Study Notes (2021-2023)<a id="TOP"></a>
+# 📝 Godot Study Notes<a id="TOP"></a>
 
 ### **目次（WebXR 対応）**
 
