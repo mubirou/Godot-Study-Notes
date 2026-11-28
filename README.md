@@ -7,7 +7,7 @@
 [Hello World](#240506) | [Hello World 2](#240507) | 
 [Debugger](#240512) | [Bounce](#240516) | 
 [Bounce 2](#240526) | [Thumbstick Control](#240604) | 
-[Thumbstick Control 2](#240607) | [Thumbstick Control 3] | 
+[Thumbstick Control 2](#240607) | [Thumbstick Control 3](#240608) | 
 [FPV Car](#240815) |
 
 ＜プログラミングあり＞  
