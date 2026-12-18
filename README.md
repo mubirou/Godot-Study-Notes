@@ -1341,26 +1341,32 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
 # <b>外部スクリプトエディタ</b>
 
 1. Godot の設定
-    1. [エディター]-[エディター設定]-[テキストエディター]-[外部] を開く
+    1. [エディター]-[エディター設定]-[一般]-[テキストエディター]-[外部] を開く（[**高度な設定**]を選択してください）
     1. 次の通り設定  
+        * [実行パス] : C:/Users/XXXXX/AppData/Local/Programs/Microsoft VS Code/Code.exe（※AppDataフォルダは見えません）
         * [外部エディターを使用] : **✔**
-        * [実行パス] : C:/Users/XXXXX/AppData/Local/Programs/Microsoft VS Code/**Code.exe**  
 
 1. Visual Studio Code の設定  
     1. VSCode を起動
-    1. [アクティビティバー（Activity Bar）] から [**godot-tolls**](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) をインストール（基本的に他のGDScript関連はインストールしない）
+    1. [アクティビティバー]（左端の四角が４つ並んだアイコン） から [**godot-tools**](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) をインストール（基本的に他のGDScript関連はインストールしない）
 
 1. Visual Studio Code のフォントの設定
-    1. [**Ricty Diminished Discord（Regular）**](https://github.com/edihbrandon/RictyDiminished/blob/master/RictyDiminishedDiscord-Regular.ttf) をダウンロード＆インストール  
-    1. [ファイル（File）]-[ユーザー設定（preferences）]-[設定（Settings）]-[設定の検索（Search settings）] で "**Editor font family**" を検索
-    1. [**Editor: Font Family**]-[フォント ファミリを制御します。] に「**'Ricty Diminished Discord Regular'**」と入力し再起動  
+    1. [**PlemolJP**](https://github.com/yuru7/PlemolJP/releases)（通常版）をダウンロードし　[PlemolJP]の以下のファイルをインストール  
+    * PlemolJP-Regular.ttf
+    * PlemolJP-Bold.ttf
+    * PlemolJP-Italic.ttf
+    * PlemolJP-BoldItalic.ttf
+    2. [ファイル（File）]-[ユーザー設定（preferences）]-[設定（Settings）]-[設定の検索（Search settings）] で "**Editor font family**" を検索
+    3. [**Editor: Font Family**]を変更し再起動  
+    変更前）Consolas, 'Courier New', monospace  
+    変更後）'PlemolJP', monospace   
     参考： [M PLUS 1 Code（Regular）](https://github.com/coz-m/MPLUS_FONTS/blob/master/fonts/otf/Mplus1Code-Regular.otf) （'M PLUS 1 Code Regular'）もあり  
 
 参考：[フォント設定](#220715)  
-実行環境：Windows 11、Godot 4.1.2、VSCode 1.83.1、godot-tools 1.3.1  
+実行環境：Windows 11、Godot 4.8、VSCode 1.151.1、godot-tools、PlemolJP 3.1.0  
 作成者：夢寐郎  
 作成日：2021年12月30日  
-更新日：2023年11月09日 godot-tools関連追記  
+更新日：2026年12月18日 Godot 4.8 対応  
 [[TOP]](#TOP)
 
 
