@@ -1348,7 +1348,8 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
 
 1. Visual Studio Code の設定  
     1. VSCode を起動
-    1. [アクティビティバー]（左端の四角が４つ並んだアイコン） から [**godot-tools**](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) をインストール（基本的に他のGDScript関連はインストールしない）
+    1. [アクティビティバー]（左端の四角が４つ並んだアイコン） から [**godot-tools**](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) をインストール  
+    ※基本的に他のGDScript関連はインストールしない
 
 1. Visual Studio Code のフォントの設定
     1. [**PlemolJP**](https://github.com/yuru7/PlemolJP/releases)（通常版）をダウンロードし　[PlemolJP]の以下のファイルをインストール  
