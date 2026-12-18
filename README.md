@@ -1360,7 +1360,6 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
     3. [**Editor: Font Family**]を変更し再起動  
     変更前）Consolas, 'Courier New', monospace  
     変更後）'PlemolJP', monospace   
-    参考： [M PLUS 1 Code（Regular）](https://github.com/coz-m/MPLUS_FONTS/blob/master/fonts/otf/Mplus1Code-Regular.otf) （'M PLUS 1 Code Regular'）もあり  
 
 参考：[フォント設定](#220715)  
 実行環境：Windows 11、Godot 4.8、VSCode 1.151.1、godot-tools、PlemolJP 3.1.0  
