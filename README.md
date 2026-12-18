@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)|
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
@@ -1361,6 +1361,11 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
     3. [**Editor: Font Family**]を以下の通り変更し再起動  
     変更前）Consolas, 'Courier New', monospace  
     変更後）'PlemolJP', monospace   
+
+1. 動作確認  
+    Godotを起動し.gdファイルをダブルクリックするとVSCodeが起動します  
+    （注意）  
+    上部に"Restricted Mode is..."と表示されてコードに色がつかない場合は [**Manage**] をクリック。"You are in Restriced Mode"と表示されたら [**Trust**] を選択 → [**Select Godot executable**] を選択し、実行ファイル（Godot_v4.8-stable_win64.exe）を探して [Select Godot executable] を選択するとコードに色がつくはずです
 
 参考：[フォント設定](#220715)  
 実行環境：Windows 11、Godot 4.8、VSCode 1.151.1、godot-tools、PlemolJP 3.1.0  
