@@ -7,6 +7,10 @@
 📝 [Godotとの出会い](#encounter)  
 
 
+### **目次（Godot 4.8 対応）**
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)|
+
+***
 ### **目次（Godot 4.0-4.2 対応）**
 
 ＜WebXR 対応＞  
