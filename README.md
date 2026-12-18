@@ -1358,7 +1358,7 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
     * PlemolJP-Italic.ttf
     * PlemolJP-BoldItalic.ttf
     2. [ファイル（File）]-[ユーザー設定（preferences）]-[設定（Settings）]-[設定の検索（Search settings）] で "**Editor font family**" を検索
-    3. [**Editor: Font Family**]を変更し再起動  
+    3. [**Editor: Font Family**]を以下の通り変更し再起動  
     変更前）Consolas, 'Courier New', monospace  
     変更後）'PlemolJP', monospace   
 
