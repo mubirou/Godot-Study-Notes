@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) |
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
@@ -2377,20 +2377,28 @@ Blender のプラグインとしても動作します（[紹介動画](https://w
 内部テキストエディターのフォント設定  
 
 1. プログラミング用フォントを検討
-    * [M PLUS 1 Code（Regular）](https://github.com/coz-m/MPLUS_FONTS/blob/master/fonts/otf/Mplus1Code-Regular.otf)
-    * [**Ricty Diminished Discord（Regular）**](https://github.com/edihbrandon/RictyDiminished/blob/master/RictyDiminishedDiscord-Regular.ttf)  
-    * 「**1lI0O**」はもちろん「**Dz**」「**全角スペース**」が見分けやすい後者を推奨
-1. ダウンロード＆インストール  
-1. [Godot]-[エディター]-[エディター設定]-[エディター]-[**コードのフォント**] を以下の通りに設定
-    * **M PLUS 1 Code** の場合  
-    C:/Users/XXX/appdata/Local/Microsoft/Windows/Fonts/Mplus1Code-Regular.otf  
-    * **Ricty Diminished Discord** の場合  
-    C:/Users/XXX/appdata/Local/Microsoft/Windows/Fonts/RictyDiminishedDiscord-Regular.ttf  
+    * [**PlemolJP**](https://github.com/yuru7/PlemolJP/releases)（通常版）  
+    ※「**1lI0O**」「**全角スペース**」「**Dz**」が見分けやすいものを推奨
+1. ダウンロード＆インストール    
+  (1) **PlemolJP_v3.1.0.zip** をダウンロード＆展開  
+  (2) **PlemolJP** フォルダの以下をインストール  
+    * PlemolJP-Regular.ttf
+    * PlemolJP-Bold.ttf
+    * PlemolJP-Italic.ttf
+    * PlemolJP-BoldItalic.ttf
+1. [Godot]-[エディター]-[エディター設定]-[一般]-[インターフェース]-[エディター]-[フォント]-[**コードのフォント**] を以下の通りに設定
+    C:/Users/XXX/appdata/Local/Microsoft/Windows/Fonts/PlemolJP-Regular.ttf
+1. 動作確認  
+  (1) [Godot] の上部の [スクリプト] タブを選択  
+  (2) 「**1lI0O**」「**全角スペース**」を入力  
+  ※外部エディタで編集した場合、内部エディタにフォーカスをあてると更新されます  
+  ※内部エディタで編集した場合、外部エディタを開いているとリアルタイムで更新されます  
 
 参考：[外部スクリプトエディタ](#220630)  
-実行環境：Windows 10、Godot 4.0 alpha 12
+実行環境：Windows 11、Godot 4.8  
 作成者：夢寐郎  
 作成日：2022年07月23日  
+更新日：2026年12月19日 Godot 4.8 対応  
 [[TOP]](#TOP)
 
 
