@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) |
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [プリミティブ](##220701) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
