@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) |
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [ブートスプラッシュ](#) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
@@ -2390,9 +2390,7 @@ Blender のプラグインとしても動作します（[紹介動画](https://w
     C:/Users/XXX/appdata/Local/Microsoft/Windows/Fonts/PlemolJP-Regular.ttf
 1. 動作確認  
   (1) [Godot] の上部の [スクリプト] タブを選択  
-  (2) 「**1lI0O**」「**全角スペース**」を入力  
-  ※外部エディタで編集した場合、内部エディタにフォーカスをあてると更新されます  
-  ※内部エディタで編集した場合、外部エディタを開いているとリアルタイムで更新されます  
+  (2) 「**1lI0O**」「**全角スペース**」等を入力して確認  
 
 参考：[外部スクリプトエディタ](#220630)  
 実行環境：Windows 11、Godot 4.8  
