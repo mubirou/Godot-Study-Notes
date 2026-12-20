@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [ブートスプラッシュ](#) |
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [ブートスプラッシュ](#261220) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
@@ -5836,6 +5836,27 @@ func _webxr_on_squeeze_end(input_source_id: int) -> void:
 Godot 4.2.2、[Godot WebXR Template 3.0](https://godotengine.org/asset-library/asset/1128)  
 作成者：夢寐郎  
 作成日：2024年05月06日  
+[[TOP]](#TOP)  
+
+
+
+<a id="261220"></a>
+
+## <b>ブートスプラッシュ</b>
+プロジェクト（project.godot）起動時に一瞬表示されるタイトル画面の設定
+
+1. [Godot]-[プロジェクト]-[プロジェクト設定]
+1. [アプリ]-[**ブートスプラッシュ**] で各種設定
+   * [背景色] : 242424（初期値 / PNGの透明部分の色）
+   * [Stretch Mode] : Keep （Disabled / Keep Width / Keep Height など）
+   * [画像を表示] : ✅ オン（チェックを外すと背景色のみ表示される）
+   * [フィルターを使用] : ✅ オン
+   * [画像] : res://**splash.png**（設定するとオリジナル画像を表示できる）  
+     ※1080x1080px のPNG画像（筆者推奨）
+   * [最小表示時間] : 0 ms
+
+作成者：MUBIROU  
+作成日：2026年12月20日  
 [[TOP]](#TOP)  
 
 
