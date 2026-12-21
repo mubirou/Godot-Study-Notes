@@ -8,7 +8,7 @@
 
 
 ### **目次（Godot 4.8 対応）**
-| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [ブートスプラッシュ](#261220) |
+| [Hello,world! (Windows) ](https://github.com/mubirou/HelloWorld/blob/master/languages/GDScript/GDScript_win.md#gdscript-windows-)| [外部スクリプトエディタ](#220630) | [フォント設定](#220715) | [ブートスプラッシュ](#261220) | [プリミティブ](#220701) |
 
 ***
 ### **目次（Godot 4.0-4.2 対応）**
@@ -1379,27 +1379,31 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
 # <b>プリミティブ</b>
 
 1. [シーン] の任意のノードを選択し [子ノードを追加]-[**MeshInstance3D**]
-1. [インスペクタ]-[Mesh]を以下の中から選択
-    * **Mesh**（新）
-    * **[ArrayMesh](https://docs.godotengine.org/ja/stable/classes/class_arraymesh.html?highlight=ArrayMesh#arraymesh)**
-    * **PlaceholderMesh**（新）
-    * **ImmediateMesh**（新）
-    * **PrimitiveMesh**（新）
-    * **BoxMesh**（旧[CubeMesh](https://docs.godotengine.org/ja/stable/classes/class_cubemesh.html?highlight=CubeMesh#cubemesh) / 立方体＝壁･柱･箱･階段）
-    * **[CapsuleMesh](https://docs.godotengine.org/ja/stable/classes/class_capsulemesh.html?highlight=CapsuleMesh#capsulemesh)**（カプセル＝物理挙動テスト）
-    * **[CylinderMesh](https://docs.godotengine.org/ja/stable/classes/class_cylindermesh.html?highlight=CylinderMesh#cylindermesh)**（円柱）
-    * **[PlaneMesh](https://docs.godotengine.org/ja/stable/classes/class_planemesh.html?highlight=PlaneMesh#planemesh)**（平面）
-    * **[PrismMesh](https://docs.godotengine.org/ja/stable/classes/class_prismmesh.html?highlight=PrismMesh#prismmesh)**（プリズム＝三角柱）
-    * **[QuadMesh](https://docs.godotengine.org/ja/stable/classes/class_quadmesh.html?highlight=QuadMesh#quadmesh)**（画像表示･動画再生用）
-    * **[SphereMesh](https://docs.godotengine.org/ja/stable/classes/class_spheremesh.html?highlight=SphereMesh#spheremesh)**（球＝星･弾丸）
-    * **TextMesh**（新/3Dテキスト）
-    * **TubeTrailMesh**（新/角柱＝多角形柱）
-    * **[PointMesh](https://docs.godotengine.org/ja/stable/classes/class_pointmesh.html?highlight=PointMesh)**
+1. [インスペクタ]-[Mesh]を以下の中から選択（上から表示順）
+    * **PrimitiveMeshを継承（各クラス -> PrimitiveMesh -> Mesh）**
+        * **[BoxMesh](https://docs.godotengine.org/ja/stable/classes/class_boxmesh.html)**（旧CubeMesh / 直方体＝壁･柱･箱･階段）
+        * **[SphereMesh](https://docs.godotengine.org/ja/stable/classes/class_spheremesh.html)**（球･楕円体･半球＝星･弾丸）
+        * **[CapsuleMesh](https://docs.godotengine.org/ja/stable/classes/class_capsulemesh.html)**（カプセル形＝キャラクターの仮表示など）
+        * **[CylinderMesh](https://docs.godotengine.org/ja/stable/classes/class_cylindermesh.html)**（円柱･円錐台）
+        * **[PrismMesh](https://docs.godotengine.org/ja/stable/classes/class_prismmesh.html)**（プリズム＝三角柱･斜面）
+        * **[TorusMesh](https://docs.godotengine.org/ja/stable/classes/class_torusmesh.html)**（トーラス＝ドーナツ形）
+        * **[PlaneMesh](https://docs.godotengine.org/ja/stable/classes/class_planemesh.html)**（平面、既定では床向き）
+    * **PlaneMeshを継承（QuadMesh -> PlaneMesh -> PrimitiveMesh -> Mesh）**
+        * **[QuadMesh](https://docs.godotengine.org/ja/stable/classes/class_quadmesh.html)**（カメラ向きの四角形＝画像表示･動画再生･ビルボード）
+    * **PrimitiveMeshを継承（各クラス -> PrimitiveMesh -> Mesh）**
+        * **[TextMesh](https://docs.godotengine.org/ja/stable/classes/class_textmesh.html)**（3Dテキスト）
+        * **[RibbonTrailMesh](https://docs.godotengine.org/ja/stable/classes/class_ribbontrailmesh.html)**（リボン状の軌跡）
+        * **[TubeTrailMesh](https://docs.godotengine.org/ja/stable/classes/class_tubetrailmesh.html)**（筒状の軌跡）
+        * **[PointMesh](https://docs.godotengine.org/ja/stable/classes/class_pointmesh.html)**（1点＝パーティクル用）
+    * **Meshを継承（各クラス -> Mesh）**
+        * **[ArrayMesh](https://docs.godotengine.org/ja/stable/classes/class_arraymesh.html)**（配列から生成）
+        * **[ImmediateMesh](https://docs.godotengine.org/ja/stable/classes/class_immediatemesh.html)**（コードで即時生成）
+        * **[PlaceholderMesh](https://docs.godotengine.org/ja/stable/classes/class_placeholdermesh.html)**（実データを持たない代用Mesh）
 
-実行環境：Windows 10、Godot 4.0 alpha 10  
-作成者：夢寐郎  
+実行環境：Windows 11、Godot 4.8  
+作成者：MUBIROU  
 作成日：2022年02月28日  
-更新日：2022年07月01日 Godot 4.0 対応  
+更新日：2026年12月21日 Godot 4.8 対応  
 [[TOP]](#TOP)
 
 
