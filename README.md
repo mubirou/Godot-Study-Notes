@@ -1369,7 +1369,7 @@ $AnimationTree["parameters/TimeScale/scale"] = 2
 
 参考：[フォント設定](#220715)  
 実行環境：Windows 11、Godot 4.8、VSCode 1.151.1、godot-tools、PlemolJP 3.1.0  
-作成者：夢寐郎  
+作成者：MUBIROU  
 作成日：2021年12月30日  
 更新日：2026年12月18日 Godot 4.8 対応  
 [[TOP]](#TOP)
@@ -2394,7 +2394,7 @@ Blender のプラグインとしても動作します（[紹介動画](https://w
 
 参考：[外部スクリプトエディタ](#220630)  
 実行環境：Windows 11、Godot 4.8  
-作成者：夢寐郎  
+作成者：MUBIROU  
 作成日：2022年07月23日  
 更新日：2026年12月19日 Godot 4.8 対応  
 [[TOP]](#TOP)
