@@ -5882,4 +5882,4 @@ Godot 4.2.2、[Godot WebXR Template 3.0](https://godotengine.org/asset-library/a
 [[TOP]](#TOP)  
 
 
-© 2021-PRESENT 夢寐郎  
+© 2021-PRESENT MUBIROU  
